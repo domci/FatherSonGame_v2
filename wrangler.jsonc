@@ -3,7 +3,9 @@
 {
   "name": "bruchlandung",
   "main": "server/worker.ts",
-  "workers_dev": true,
+  // Served only on the real domain: workers.dev and version addresses skip its rules.
+  "workers_dev": false,
+  "preview_urls": false,
   "routes": [{ "pattern": "crashlanded.dom-builds.com", "custom_domain": true }],
   "compatibility_date": "2025-09-01",
   "assets": {
